@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Профориентация — Найди своё призвание</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <div id="screen-welcome" class="screen active">
+    <div class="welcome-card">
+      <div class="logo">
+        <span class="logo-icon">&#9733;</span>
+        <span class="logo-text">ПрофГид</span>
+      </div>
+      <h1>Найди своё призвание</h1>
+      <p class="subtitle">
+        Пройди короткий тест и узнай, какие профессии подходят именно тебе.
+        Всего <strong>15 вопросов</strong> — займёт около 3 минут.
+      </p>
+      <button class="btn btn-primary" id="btn-start">Начать тест</button>
+    </div>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="screen-quiz" class="screen">
+    <div class="quiz-container">
+      <header class="quiz-header">
+        <div class="logo-small">
+          <span class="logo-icon">&#9733;</span>
+          <span class="logo-text">ПрофГид</span>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <span class="progress-label" id="progress-label">1 / 15</span>
+        </div>
+      </header>
+
+      <div class="question-area">
+        <p class="question-category" id="question-category"></p>
+        <h2 class="question-text" id="question-text"></h2>
+        <div class="options-grid" id="options-grid"></div>
+      </div>
+
+      <footer class="quiz-footer">
+        <button class="btn btn-secondary" id="btn-prev" disabled>&#8592; Назад</button>
+        <button class="btn btn-primary" id="btn-next" disabled>Далее &#8594;</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- LOADING SCREEN -->
+  <div id="screen-loading" class="screen">
+    <div class="loading-card">
+      <div class="spinner"></div>
+      <p>Анализируем твои ответы...</p>
+    </div>
+  </div>
+
+  <!-- RESULTS SCREEN -->
+  <div id="screen-results" class="screen">
+    <div class="results-container">
+      <header class="results-header">
+        <div class="logo-small">
+          <span class="logo-icon">&#9733;</span>
+          <span class="logo-text">ПрофГид</span>
+        </div>
+      </header>
+
+      <div class="results-hero">
+        <p class="results-intro">Твои результаты готовы!</p>
+        <h2 id="top-career-title"></h2>
+        <p id="top-career-desc"></p>
+      </div>
+
+      <section class="results-section">
+        <h3>Подходящие сферы деятельности</h3>
+        <div class="career-cards" id="career-cards"></div>
+      </section>
+
+      <section class="results-section">
+        <h3>Твой профиль по категориям</h3>
+        <div class="radar-wrap" id="radar-wrap"></div>
+      </section>
+
+      <div class="results-actions">
+        <button class="btn btn-secondary" id="btn-restart">Пройти ещё раз</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
